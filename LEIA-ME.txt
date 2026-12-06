@@ -1,0 +1,10 @@
+MEF – TRELIÇAS 3D | Protótipo acadêmico
+
+WINDOWS: instale Python 3.11 ou 3.12 (python.org), marcando Add Python to PATH. Extraia todo o ZIP e execute INICIAR.bat. A primeira execução instala dependências e requer internet. O navegador abrirá em localhost:8501. Mantenha a janela de terminal aberta.
+Alternativa no terminal, dentro da pasta: python -m pip install -r requirements.txt; depois python -m streamlit run app.py.
+
+Clique em Calcular para testar o exemplo. Edite as tabelas para novos modelos. As linhas dos nós são numeradas a partir de 1. Use unidades SI. Apoios marcados têm deslocamento zero. Para fechar, pressione Ctrl+C no terminal.
+
+Formulação: L = norma(xj-xi); d = (xj-xi)/L; q = [-d,d]; k = EA/L q q^T. Montagem por conectividade; solução Kff uf = Ff; reações R = Ku-F; deformação axial = q^T ue/L; tensão = E vezes deformação; normal = tensão vezes A.
+
+Validação: python teste.py executa teste analítico de barra axial e teste de equilíbrio/simetria de uma treliça espacial. O exemplo do professor não foi fornecido e ainda deve ser comparado. Interface não testada em Windows. Uso acadêmico, não dimensionamento de estruturas reais.
